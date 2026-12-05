@@ -5,6 +5,10 @@
   "icon": "resources/icon.png",
   "version": "0.0.1",
   "publisher": "nlnoj",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhaoyh2012/nlnojVScode.git"
+  },
   "engines": {
     "vscode": "^1.85.0"
   },
