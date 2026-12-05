@@ -9,7 +9,7 @@
 
 ## 安装和运行
 
-在vscode扩展页面点右上三个点中最后一个Install from VSIX...并选入文件nlnojVScode.vsix。
+在vscode扩展页面点右上三个点中最后一个Install from VSIX...并选入文件nlnoj-vscode-0.0.1.vsix。
 
 1. 运行 **NLNOJ: Set Automation Token**，输入自动化令牌。令牌保存在 VS Code `SecretStorage` 中，不会写入项目文件。
 2. 打开要提交的代码文件，运行 **NLNOJ: Submit Current File**。
